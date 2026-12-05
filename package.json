@@ -16,7 +16,7 @@
   "dependencies": {
     "@maxel01/vue-leaflet": "1.0.0-beta.8",
     "leaflet": "2.0.0-alpha.1",
-    "vue": "^3.5.43",
+    "vue": "^3.5.46",
     "vue-i18n": "^11.4.16",
     "vue-router": "^5.4.0"
   },
