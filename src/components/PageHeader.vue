@@ -3,9 +3,7 @@
     <div class="page-head-num">{{ num }}</div>
     <div class="page-head-right">
       <p class="section-en">{{ locale === 'ja' ? en : ja }}</p>
-      <h2 class="section-ja">
-        {{ locale === 'ja' ? ja : en }}<small v-if="displaySub">{{ displaySub }}</small>
-      </h2>
+      <h2 class="section-ja">{{ locale === 'ja' ? ja : en }}<small v-if="displaySub">{{ displaySub }}</small></h2>
     </div>
   </div>
 </template>
