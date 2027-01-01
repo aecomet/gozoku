@@ -38,8 +38,8 @@ importers:
         specifier: ^1.9.22
         version: 1.9.22
       '@vitejs/plugin-vue':
-        specifier: ^6.0.10
-        version: 6.0.10(vite@8.3.4(less@4.9.1(supports-color@7.2.0))(sass@1.108.2)(terser@5.49.2)(yaml@2.9.0))(vue@3.5.46(typescript@7.0.2))
+        specifier: ^6.1.2
+        version: 6.1.2(vite@8.3.4(less@4.9.1(supports-color@7.2.0))(sass@1.108.2)(terser@5.49.2)(yaml@2.9.0))(vue@3.5.46(typescript@7.0.2))
       '@vue/test-utils':
         specifier: ^2.5.1
         version: 2.5.1(@vue/compiler-dom@3.5.46)(@vue/server-renderer@3.5.46)(vue@3.5.46(typescript@7.0.2))
@@ -559,6 +559,9 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@types/chai@5.2.3':
     resolution: {integrity: sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==}
 
@@ -704,12 +707,12 @@ packages:
     peerDependencies:
       vue: '>=3.5.18'
 
-  '@vitejs/plugin-vue@6.0.10':
-    resolution: {integrity: sha512-b80aUQh3n+qEzzZm5oQp3rT2QImeCx58K6eFl/RkJ3d65KW0kTuv5lNsLRVAjbW9YRUpo/wzmvzMgV34bTAItA==}
+  '@vitejs/plugin-vue@6.1.2':
+    resolution: {integrity: sha512-y8jggAgWIHNKA9/L15iEosqYrxIev4pj2akrYMfJ2VSLpLjRSJOakEj36g/QF1pxwN+I68B1PfayJ6kPREBdAA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-      vue: ^3.2.25 || ^3.6.0-rc.10
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@vitest/mocker@5.0.3':
     resolution: {integrity: sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg==}
@@ -2161,6 +2164,8 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
+  '@rolldown/pluginutils@1.1.2': {}
+
   '@types/chai@5.2.3':
     dependencies:
       '@types/deep-eql': 4.0.2
@@ -2246,9 +2251,9 @@ snapshots:
       unhead: 2.1.17
       vue: 3.5.46(typescript@7.0.2)
 
-  '@vitejs/plugin-vue@6.0.10(vite@8.3.4(less@4.9.1(supports-color@7.2.0))(sass@1.108.2)(terser@5.49.2)(yaml@2.9.0))(vue@3.5.46(typescript@7.0.2))':
+  '@vitejs/plugin-vue@6.1.2(vite@8.3.4(less@4.9.1(supports-color@7.2.0))(sass@1.108.2)(terser@5.49.2)(yaml@2.9.0))(vue@3.5.46(typescript@7.0.2))':
     dependencies:
-      '@rolldown/pluginutils': 1.0.1
+      '@rolldown/pluginutils': 1.1.2
       vite: 8.3.4(less@4.9.1(supports-color@7.2.0))(sass@1.108.2)(terser@5.49.2)(yaml@2.9.0)
       vue: 3.5.46(typescript@7.0.2)
 
